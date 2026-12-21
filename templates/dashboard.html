@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileCare | Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <h1>SmileCare</h1>
+            <p class="subtitle">Patient Portal</p>
+
+            <h2>Welcome, {{ patient.full_name }}</h2>
+
+            <p>Your patient dashboard is ready.</p>
+
+            <div class="form-group">
+                <strong>Patient ID:</strong>
+                <p>{{ patient.patient_code }}</p>
+            </div>
+
+            <div class="form-group">
+                <strong>Email:</strong>
+                <p>{{ patient.email }}</p>
+            </div>
+
+            <div class="form-group">
+                <strong>Phone:</strong>
+                <p>{{ patient.phone }}</p>
+            </div>
+
+            <div class="form-group">
+                <strong>Date of Birth:</strong>
+                <p>{{ patient.date_of_birth }}</p>
+            </div>
+
+            <div class="form-group">
+                <strong>Dental Notes:</strong>
+                <p>{{ patient.dental_notes }}</p>
+            </div>
+            <hr>
+
+<h2>My Appointments</h2>
+
+{% if appointments %}
+
+    {% for appointment in appointments %}
+
+        <div class="form-group">
+
+            <strong>Date:</strong>
+            <p>{{ appointment.appointment_date }}</p>
+
+            <strong>Time:</strong>
+            <p>{{ appointment.appointment_time }}</p>
+
+            <strong>Reason:</strong>
+            <p>{{ appointment.reason }}</p>
+
+            <strong>Status:</strong>
+            <p>{{ appointment.status }}</p>
+
+                </div>
+
+                {% endfor %}
+
+            {% else %}
+
+            <p>You have no appointments yet.</p>
+
+            {% endif %}
+            <a href="{{ url_for('appointments') }}" class="submit-button">
+                Book an Appointment
+            </a>
+            <br> <br> <br>
+            <a href="{{ url_for('logout') }}" class="submit-button logout-button">
+                Log Out
+            </a>
+
+            <p class="demo-note">
+                All displayed patient information is fictional.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
