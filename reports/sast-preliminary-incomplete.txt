@@ -1,0 +1,61 @@
+SmileCare SAST Baseline Scan
+Date: 2026-12-21 06:09:37
+Tool: Semgrep 1.190.0
+Target: Python application source code
+Command: semgrep scan --config p/python --metrics=off --exclude .venv --exclude instance --exclude tools --exclude reports --exclude .git .
+
+semgrep :                
+
+At line:3 char:1
+
++ semgrep scan --config p/python --metrics=off --exclude .venv --exclud ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (               :String) [], RemoteException
+
+    + FullyQualifiedErrorId : NativeCommandError
+
+ 
+
+               
+
+铃쌀¶껃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶觃਀਀쌀뛃쌀© Scan Status 铃쌀¶꧃਀਀쌀뛃쌀¶铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀¿
+
+  Scanning 12 files tracked by git with 151 Code rules:
+
+  Scanning 5 files with 151 python rules.
+
+                
+
+                
+
+铃쌀¶껃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀
+
+铃쌀¶꧃ 匀挀愀渀 匀甀洀洀愀爀礀 쌀뛃쌀©
+
+铃쌀¶뛃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀¿
+
+铃숀£ꃃ 匀挀愀渀 挀漀洀瀀氀攀琀攀搀 猀甀挀挀攀猀猀昀甀氀氀礀⸀਀਀ 쌀蟃쌀³ Findings: 1 (1 blocking)
+
+ 铃쌀돃 刀甀氀攀猀 爀甀渀㨀 ㄀㔀㄀਀਀ 쌀蟃쌀³ Targets scanned: 5
+
+ 铃쌀돃 倀愀爀猀攀搀 氀椀渀攀猀㨀 縀㄀　　⸀　─਀਀ 쌀蟃쌀³ Scan skipped: 
+
+   铃쌀¹ꫂ 䴀愀琀挀栀椀渀最 ⴀⴀ攀砀挀氀甀搀攀 瀀愀琀琀攀爀渀猀㨀 ㌀਀਀ 쌀蟃쌀³ Scan was limited to files tracked by git
+
+ 铃쌀돃 䘀漀爀 愀 搀攀琀愀椀氀攀搀 氀椀猀琀 漀昀 猀欀椀瀀瀀攀搀 昀椀氀攀猀 愀渀搀 氀椀渀攀猀Ⰰ 爀甀渀 猀攀洀最爀攀瀀 眀椀琀栀 琀栀攀 ⴀⴀ瘀攀爀戀漀猀攀 昀氀愀最਀਀刀愀渀 ㄀㔀㄀ 爀甀氀攀猀 漀渀 㔀 昀椀氀攀猀㨀 ㄀ 昀椀渀搀椀渀最⸀਀਀                  ਀਀                  ਀਀쌀뛃쌀®铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶觃਀਀쌀뛃쌀© 1 Code Finding 铃쌀¶꧃਀਀쌀뛃쌀¶铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶뿃਀਀          ਀਀    愀瀀瀀⸀瀀礀਀਀    쌀飃숀»铃쌀胢▙ python.flask.security.audit.debug-enabled.debug-enabled
+
+          铃쌀胢▘铃쌀胢▘ Blocking 铃쌀胢▙铃쌀胢▙
+
+          Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will   
+
+          leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug'
+
+          using system environment variables.                                                                 
+
+          Details: https://sg.run/dKrd                                                                        
+
+                                                                                                              
+
+          173铃쌀¶ꗃ 愀瀀瀀⸀爀甀渀⠀搀攀戀甀最㴀吀爀甀攀⤀਀਀਀਀਀

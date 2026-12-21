@@ -1,0 +1,64 @@
+SmileCare SAST Baseline Scan - Complete
+Date: 2026-12-21 06:12:22
+Tool: Semgrep 1.190.0
+Targets: app.py, database.py, forms.py, verify_database.py, scripts/
+Command: semgrep scan --config p/python --metrics=off --no-git-ignore app.py database.py forms.py verify_database.py scripts
+
+semgrep :                
+
+At line:3 char:1
+
++ semgrep scan --config p/python --metrics=off --no-git-ignore app.py d ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (               :String) [], RemoteException
+
+    + FullyQualifiedErrorId : NativeCommandError
+
+ 
+
+               
+
+铃쌀¶껃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶觃਀਀쌀뛃쌀© Scan Status 铃쌀¶꧃਀਀쌀뛃쌀¶铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀¿
+
+  Scanning 6 files with 151 Code rules:
+
+  Scanning 5 files with 151 python rules.
+
+                
+
+                
+
+铃쌀¶껃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀
+
+铃쌀¶꧃ 匀挀愀渀 匀甀洀洀愀爀礀 쌀뛃쌀©
+
+铃쌀¶뛃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀¿
+
+铃숀£ꃃ 匀挀愀渀 挀漀洀瀀氀攀琀攀搀 猀甀挀挀攀猀猀昀甀氀氀礀⸀਀਀ 쌀蟃쌀³ Findings: 1 (1 blocking)
+
+ 铃쌀돃 刀甀氀攀猀 爀甀渀㨀 ㄀㔀㄀਀਀ 쌀蟃쌀³ Targets scanned: 5
+
+ 铃쌀돃 倀愀爀猀攀搀 氀椀渀攀猀㨀 縀㄀　　⸀　─਀਀ 쌀蟃쌀³ No ignore information available
+
+Ran 151 rules on 5 files: 1 finding.
+
+                  
+
+                  
+
+铃쌀¶껃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀
+
+铃쌀¶꧃ ㄀ 䌀漀搀攀 䘀椀渀搀椀渀最 쌀뛃쌀©
+
+铃쌀¶뛃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀铃쌀¶蟃쌀뛃쌀¿
+
+          
+
+    app.py
+
+    铃쌀믂쌀飃馀‥瀀礀琀栀漀渀⸀昀氀愀猀欀⸀猀攀挀甀爀椀琀礀⸀愀甀搀椀琀⸀搀攀戀甀最ⴀ攀渀愀戀氀攀搀⸀搀攀戀甀最ⴀ攀渀愀戀氀攀搀਀਀          쌀飃颀쌥飃颀‥䈀氀漀挀欀椀渀最 쌀飃馀쌥飃馀ਥ਀          䐀攀琀攀挀琀攀搀 䘀氀愀猀欀 愀瀀瀀 眀椀琀栀 搀攀戀甀最㴀吀爀甀攀⸀ 䐀漀 渀漀琀 搀攀瀀氀漀礀 琀漀 瀀爀漀搀甀挀琀椀漀渀 眀椀琀栀 琀栀椀猀 昀氀愀最 攀渀愀戀氀攀搀 愀猀 椀琀 眀椀氀氀   ਀਀          氀攀愀欀 猀攀渀猀椀琀椀瘀攀 椀渀昀漀爀洀愀琀椀漀渀⸀ 䤀渀猀琀攀愀搀Ⰰ 挀漀渀猀椀搀攀爀 甀猀椀渀最 䘀氀愀猀欀 挀漀渀昀椀最甀爀愀琀椀漀渀 瘀愀爀椀愀戀氀攀猀 漀爀 猀攀琀琀椀渀最 ✀搀攀戀甀最✀਀਀          甀猀椀渀最 猀礀猀琀攀洀 攀渀瘀椀爀漀渀洀攀渀琀 瘀愀爀椀愀戀氀攀猀⸀                                                                 ਀਀          䐀攀琀愀椀氀猀㨀 栀琀琀瀀猀㨀⼀⼀猀最⸀爀甀渀⼀搀䬀爀搀                                                                        ਀਀                                                                                                              ਀਀          ㄀㜀㌀쌀뛃쌀¥ app.run(debug=True)
+
+
+
