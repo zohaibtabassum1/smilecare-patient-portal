@@ -8,7 +8,7 @@ This project is an educational security-development exercise. It demonstrates a 
 
 ## Technology Stack
 
-- Python 3.15
+- Python 3.15.2
 - Flask
 - Flask-WTF and WTForms
 - SQLite
