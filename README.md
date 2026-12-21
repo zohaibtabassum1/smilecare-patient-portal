@@ -92,7 +92,7 @@ All five demonstration accounts use the same password.
 | fictional004 | SmileCare-Demo-2026! |
 | fictional005 | SmileCare-Demo-2026! |
 
-These are public demonstration credentials, not real patient accounts. Never reuse them in a real application.
+These credentials are intentionally published for this fictional, local-only lab application and are not real patient accounts. Never reuse them in a real application.
 
 ## Fictional Data Safeguards
 
