@@ -1,4 +1,4 @@
-# SmileCare Patient Portal
+﻿# SmileCare Patient Portal
 
 A fictional patient portal developed for the **Secure Development Programme for SmileCare Dental Clinic**.
 
@@ -150,6 +150,23 @@ The reports capture the initial security assessment. Findings must be interprete
 - This project has not undergone a complete production security assessment.
 
 **Never enter real patient information into this application.**
+
+## Task 2: Threat Model and Security Requirements
+
+A structured STRIDE-based threat assessment was completed for the fictional patient portal.
+
+**Deliverables:**
+
+- [Threat Model](threat-model/threat-model.md): documents the application scope, assets, trust boundaries, STRIDE threat scenarios, attacker outcomes, existing controls, recommended mitigations, and risk priorities.
+- [Data Flow Diagram](threat-model/data-flow-diagram.drawio): illustrates the patient portal components, data flows, and trust boundaries. Open the diagram in [diagrams.net](https://app.diagrams.net/) to view or edit it.
+
+**Security requirements:** The threat model defines 12 security requirements (SR-01 to SR-12), covering secrets, dependencies, debug mode, SQL queries, CSRF, authorization, session cookies, input validation, rate limiting, audit logging, database protection, and HTTPS.
+
+**Mitigation trade-offs:** The assessment documents trade-offs for HTTPS and secure cookies, login rate limiting, audit logging, and demonstration credentials.
+
+The CI enforcement methods in the threat model are proposed requirements for subsequent implementation. They are not represented as already implemented security gates.
+
+The assessment is based on source-code review and the local educational application. It is not a penetration test or a production security certification. No real patient data is used.
 
 ## Project Status
 
